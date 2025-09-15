@@ -1,0 +1,11 @@
+package com.codewithmosh.store.mappers;
+
+import com.codewithmosh.store.DTO.UserDTO;
+import com.codewithmosh.store.entities.User;
+import org.mapstruct.Mapper;
+import org.mapstruct.Mapping;
+
+@Mapper(componentModel = "spring")
+public interface UserMapper {
+    UserDTO toDTO(User user);
+}
